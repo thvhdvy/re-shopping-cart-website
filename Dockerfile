@@ -5,7 +5,6 @@ WORKDIR /app
 
 # Copy Gradle files
 COPY build.gradle settings.gradle ./
-COPY gradle ./gradle
 
 # Download dependencies (cached layer)
 RUN gradle dependencies --no-daemon || true
