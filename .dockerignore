@@ -1,0 +1,49 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.idea
+.vscode
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+
+# Build outputs
+build/
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Documentation
+*.md
+README*
+
+# CI/CD
+.github/
+ci-cd.yaml
+
+# Environment files (will be provided at runtime)
+.env*
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+src/test/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
